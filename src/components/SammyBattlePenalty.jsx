@@ -815,6 +815,8 @@ const SammyBattlePenalty = ({ onSceneChange }) => {
                     </div>
                 </div>
             )}
+
+
             {/* Confirm prompt splash */}
             {confirmPrompt && (
                 <div
@@ -869,7 +871,7 @@ const SammyBattlePenalty = ({ onSceneChange }) => {
                                 fontFamily: "ITCKRIST, sans-serif",
                             }}
                         >
-                            Try Again
+                            Yes
                         </button>
 
                         <button
@@ -889,7 +891,7 @@ const SammyBattlePenalty = ({ onSceneChange }) => {
                                 fontFamily: "ITCKRIST, sans-serif",
                             }}
                         >
-                            Quit
+                            No
                         </button>
                     </div>
                 </div>

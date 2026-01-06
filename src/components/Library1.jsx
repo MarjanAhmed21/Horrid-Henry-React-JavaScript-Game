@@ -613,7 +613,7 @@ const Library1 = ({ onSceneChange, previousScene }) => {
 
             <img
                 src={MinigameActivator}
-                alt="MinigameActivator1"
+                alt="LibrarySortMinigame"
                 style={{
                     position: 'absolute',
                     left: 172,
@@ -674,6 +674,7 @@ const Library1 = ({ onSceneChange, previousScene }) => {
 
             {showMinigamePrompt && (
                 <div
+                    id="minigameSplash"
                     className="pop-in"
                     style={{
                         position: 'absolute',
@@ -712,7 +713,7 @@ const Library1 = ({ onSceneChange, previousScene }) => {
                         <button
                             onClick={() => {
                                 setShowMinigamePrompt(false);
-                                // later: onSceneChange?.('MinigameScene', 'Library1');
+                                onSceneChange?.('LibrarySortMinigame', 'Library1');
                             }}
                             style={{
                                 marginRight: '20px',
@@ -727,7 +728,10 @@ const Library1 = ({ onSceneChange, previousScene }) => {
                         </button>
 
                         <button
-                            onClick={() => setShowMinigamePrompt(false)}
+                            onClick={() => {
+                                document.getElementById('minigameSplash').className = 'pop-out';
+                                setTimeout(() => setShowMinigamePrompt(false), 300);
+                            }}
                             style={{
                                 padding: '5px 20px',
                                 fontSize: '30px',
@@ -774,7 +778,7 @@ const Library1 = ({ onSceneChange, previousScene }) => {
                         <button
                             onClick={() => {
                                 setCaughtPrompt(false);
-                                onSceneChange?.('SchoolInsideA', 'SchoolInsideB');
+                                onSceneChange?.('LibraryStartup', 'SchoolInsideB');
                             }}
 
                             style={{
